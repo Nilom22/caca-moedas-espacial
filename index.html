@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="Caça-Moedas Espacial: colete moedas, desvie dos asteroides e bata seu recorde.">
+  <title>Caça-Moedas Espacial</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <h1>🚀 Caça-Moedas Espacial</h1>
+      <p>Colete as moedas douradas e desvie dos asteroides!</p>
+    </header>
+
+    <section class="game-card" aria-label="Jogo Caça-Moedas Espacial">
+      <div class="hud" aria-live="polite">
+        <div class="hud-item">
+          <span class="hud-label">Pontos</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">Vidas</span>
+          <strong id="lives" aria-label="3 vidas">❤️❤️❤️</strong>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">Nível</span>
+          <strong id="level">1</strong>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">Recorde</span>
+          <strong id="record">0</strong>
+        </div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="800" height="600" aria-label="Área do jogo. Use as setas, A e D, o mouse ou o dedo para mover a nave."></canvas>
+
+        <div id="overlay" class="overlay">
+          <div class="overlay-box">
+            <h2 id="overlayTitle">Pronto para decolar?</h2>
+            <p id="overlayText">Mova a nave, pegue as moedas e não deixe os asteroides te acertarem. Você tem 3 vidas.</p>
+            <button id="startButton" class="primary-button" type="button">▶ Jogar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="pauseButton" type="button" disabled>⏸ Pausar</button>
+        <button id="restartButton" type="button">↻ Recomeçar</button>
+        <button id="soundButton" type="button" aria-pressed="true">🔊 Som ligado</button>
+      </div>
+
+      <p class="instructions">
+        <strong>Como mover:</strong> setas ← → ou teclas A/D no teclado.
+        No celular, arraste o dedo sobre a tela do jogo. Com o mouse, é só mover.
+        Aperte <strong>Espaço</strong> ou <strong>P</strong> para pausar.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <p>Feito com HTML, CSS e JavaScript. Seu recorde fica salvo neste navegador.</p>
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
